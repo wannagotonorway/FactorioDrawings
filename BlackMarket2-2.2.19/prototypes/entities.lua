@@ -56,7 +56,7 @@ data:extend(
 			unit = {
 				count = 75,
 				ingredients = {
-					{"automation-science-pack", 1},
+					{type = "item", name = "automation-science-pack", amount = 1},
 				},
 				time = 15
 			},
@@ -80,8 +80,8 @@ data:extend(
 			unit = {
 				count = 75,
 				ingredients = {
-					{"automation-science-pack", 1},
-					{"logistic-science-pack", 1},
+					{type = "item", name = "automation-science-pack", amount = 1},
+					{type = "item", name = "logistic-science-pack", amount = 1},
 				},
 				time = 20
 			},
@@ -109,8 +109,8 @@ data:extend(
 			unit = {
 				count = 150,
 				ingredients = {
-					{"automation-science-pack", 1},
-					{"logistic-science-pack", 1},
+					{type = "item", name = "automation-science-pack", amount = 1},
+					{type = "item", name = "logistic-science-pack", amount = 1},
 				},
 				time = 25
 			},
@@ -139,9 +139,9 @@ data:extend(
 			unit = {
 				count = 150,
 				ingredients = {
-					{"automation-science-pack", 1},
-					{"logistic-science-pack", 1},
-					{"chemical-science-pack", 1},
+					{type = "item", name = "automation-science-pack", amount = 1},
+					{type = "item", name = "logistic-science-pack", amount = 1},
+					{type = "item", name = "chemical-science-pack", amount = 1},
 				},
 				time = 15
 			},
@@ -162,9 +162,9 @@ data:extend(
 			unit = {
 				count = 200,
 				ingredients = {
-					{"automation-science-pack", 1},
-					{"logistic-science-pack", 1},
-					{"chemical-science-pack", 1},
+					{type = "item", name = "automation-science-pack", amount = 1},
+					{type = "item", name = "logistic-science-pack", amount = 1},
+					{type = "item", name = "chemical-science-pack", amount = 1},
 				},
 				time = 15
 			},
@@ -185,9 +185,9 @@ data:extend(
 			unit = {
 				count = 250,
 				ingredients = {
-					{"automation-science-pack", 1},
-					{"logistic-science-pack", 1},
-					{"chemical-science-pack", 1},
+					{type = "item", name = "automation-science-pack", amount = 1},
+					{type = "item", name = "logistic-science-pack", amount = 1},
+					{type = "item", name = "chemical-science-pack", amount = 1},
 				},
 				time = 15
 			},
@@ -571,4 +571,11 @@ end
 
 for _, name in pairs(names_accus) do
 	data.raw["accumulator"][name].additional_pastable_entities = names_pastable
+end
+
+-- 2.1 split hand crafting into its own category. The default is only "crafting".
+for name, recipe in pairs(data.raw.recipe) do
+	if name:sub(1, 7) == "trader-" then
+		recipe.categories = {"crafting", "hand-crafting"}
+	end
 end

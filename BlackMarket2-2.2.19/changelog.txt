@@ -1,4 +1,12 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.2.20
+Date: 2026-10-26
+  Changes:
+    - Updated to Factorio 2.1
+    - Trading recipes can be hand-crafted again
+  Bugfixes:
+    - Fluid trading uses the 2.1 fluid API
+---------------------------------------------------------------------------------------------------
 Version: 2.2.19
 Date: 2026-04-01
   Changes:
