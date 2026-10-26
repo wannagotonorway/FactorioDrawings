@@ -1,0 +1,22 @@
+{
+  "name": "more-module-slots",
+  "version": "2026.10.26",
+  "date": "2026-10-26",
+  "title": "More Module Slots",
+  "author": "EnigmaticAussie, Honktown",
+  "dependencies": [
+    "base",
+    "?angelssmelting",
+    "?angelspetrochem",
+    "?angelsrefining",
+    "?bobassembly",
+    "?bobgreenhouse",
+    "?bobmining",
+    "?burner-fuel-bonus",
+    "?module-requestor",
+    "?ultimatebelts",
+    "?space-age"
+  ],
+  "description": "Add more module slots to anything that can currently accept them, and sometimes, some that dont.",
+  "factorio_version": "2.1"
+}
