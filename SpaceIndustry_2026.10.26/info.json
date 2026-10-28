@@ -1,0 +1,15 @@
+{
+  "name": "SpaceIndustry",
+  "version": "2026.10.26",
+  "title": "Space Industry",
+  "author": "Veros123",
+  "description": "space rails, chests and robots,and you can build your mega-factroy in space platform.",
+  "dependencies": [
+    "base >= 2.1",
+    "space-age >= 2.1",
+    "elevated-rails >= 2.1",
+    "? electricboiler >= 2.0.0",
+    "? se-space-trains >= 1.0.2"
+  ],
+  "factorio_version": "2.1"
+}

@@ -10,9 +10,6 @@ mod_gui = require("mod-gui")
 
 configure_settings()
 
-local table = require('__flib__.table')
--- local gui = require('__flib__.gui') -- Currently unused
-
 local trader_type = { item = 1, fluid = 2, energy = 3, "item", "fluid", "energy" }
 local energy_name = "market-energy" -- name of fake energy item
 
@@ -1246,7 +1243,7 @@ local function compute_recipe_purity(recipe_name, item_name)
 	local other_amount = 0   -- the other stuff that the recipe produces
 	local ingredient_amount = 0 -- the stuff we are actually trying to solve for
 
-	table.for_each(recipe.products, function(product)
+	for _, product in pairs(recipe.products) do
 		-- here we categorize each of the recipes products into product or other
 		if product.name == item_name then
 			if product.amount ~= nil then
@@ -1260,7 +1257,7 @@ local function compute_recipe_purity(recipe_name, item_name)
 		elseif product.amount_min and product.amount_max and product.probability then
 			other_amount = other_amount + (product.amount_min + product.amount_max) / 2 * product.probability
 		end
-	end)
+	end
 
 	-- cant divide by 0
 	if other_amount == 0 then other_amount = 1 end
@@ -1407,16 +1404,17 @@ local function update_objects_prices()
 
 					-- or recipes with catalysts
 					local hasCatalyst = false
-					table.for_each(recipe.products, function(recipe_product)
+					for _, recipe_product in pairs(recipe.products) do
 						-- if the recipe just straight up tells us
 						if recipe_product.catalyst_amount ~= nil and recipe_product.catalyst_amount > 0 then
 							hasCatalyst = true
 							-- otherwise check for name matches
 						else
-							table.for_each(recipe.ingredients,
-								function(ingr) if ingr.name == recipe_product.name then hasCatalyst = true end end)
+							for _, ingr in pairs(recipe.ingredients) do
+								if ingr.name == recipe_product.name then hasCatalyst = true end
+							end
 						end
-					end)
+					end
 
 					if new_purity > old_purity and isBarrel == false and hasCatalyst == false then
 						item_recipe.recipe =
@@ -1499,8 +1497,9 @@ end
 
 local function multiply_prices()
 	if not (settings.global["BM2-price_multiplyer"] == nil or settings.global["BM2-price_multiplyer"].value == 1) then -- no point of multiplying prices if its just by 1 or not configured at all
-		table.for_each(storage.prices,
-			function(price) price.current = price.current * settings.global["BM2-price_multiplyer"].value end)
+		for _, price in pairs(storage.prices) do
+			price.current = price.current * settings.global["BM2-price_multiplyer"].value
+		end
 	end
 end
 

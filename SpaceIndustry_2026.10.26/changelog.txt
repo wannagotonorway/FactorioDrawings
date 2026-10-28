@@ -1,0 +1,14 @@
+---------------------------------------------------------------------------------------------------
+Version: 2026.10.26
+Date: 2026-10-28
+  Changes:
+    - Updated to Factorio 2.1
+    - Construction and logistic robots can be used in space together with roboports
+    - Train stops, ramps and supports follow the space rail setting
+  Bugfixes:
+    - Cheap platform and platform capacity settings now honor their checkbox
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 2024-11-16
+  Changes:
+    - Initial release
