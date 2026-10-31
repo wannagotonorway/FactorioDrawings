@@ -5,8 +5,10 @@
   "title": "More Module Slots Continued",
   "author": "EnigmaticAussie, Honktown, wannagotonorway",
   "contact": "EnigmaticAussie, Honktown, wannagotonorway",
+  "homepage": "https://mods.factorio.com/mod/more-module-slots",
   "dependencies": [
     "base",
+    "? more-module-slots",
     "?angelssmelting",
     "?angelspetrochem",
     "?angelsrefining",

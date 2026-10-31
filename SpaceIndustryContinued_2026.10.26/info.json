@@ -4,11 +4,13 @@
   "title": "Space Industry Continued",
   "author": "Veros123, wannagotonorway",
   "contact": "Veros123, wannagotonorway",
+  "homepage": "https://mods.factorio.com/mod/space-industry",
   "description": "space rails, chests and robots,and you can build your mega-factroy in space platform.",
   "dependencies": [
     "base >= 2.1",
     "space-age >= 2.1",
     "elevated-rails >= 2.1",
+    "? space-industry",
     "? electricboiler >= 2.0.0",
     "? se-space-trains >= 1.0.2"
   ],
