@@ -1,12 +1,12 @@
 {
-	"name": "BlackMarket2",
+	"name": "BlackMarket2Continued",
 	"version": "2026.10.26",
 	"date": "2026-10-26",
-	"title": "Black Market 2",
-	"author": "djmango",
+	"title": "Black Market 2 Continued",
+	"author": "djmango, wannagotonorway",
 	"description": "Sell and buy items/fluids/energy on the universal black market using trading chests/tanks/accumulators, choosing the frequency of exchanges and related fees. You can now sell your overproduction and buy things that you don't want to craft by yourself. You can also use these trading units as a paying shipment system.",
 	"homepage": "https://github.com/djmango/BlackMarket2",
-	"contact": "djmango",
+	"contact": "djmango, wannagotonorway",
 	"factorio_version": "2.1",
 	"dependencies": [
 		"base >= 2.1.0",

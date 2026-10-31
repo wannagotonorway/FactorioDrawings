@@ -1,8 +1,9 @@
 {
-  "name": "SpaceIndustry",
+  "name": "SpaceIndustryContinued",
   "version": "2026.10.26",
-  "title": "Space Industry",
-  "author": "Veros123",
+  "title": "Space Industry Continued",
+  "author": "Veros123, wannagotonorway",
+  "contact": "Veros123, wannagotonorway",
   "description": "space rails, chests and robots,and you can build your mega-factroy in space platform.",
   "dependencies": [
     "base >= 2.1",
