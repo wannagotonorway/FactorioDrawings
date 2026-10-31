@@ -1,0 +1,14 @@
+{
+  "name": "InfiniteResourcesContinued",
+  "version": "2026.10.31",
+  "title": "Infinite Resources Continued",
+  "author": "sonaxaton, wannagotonorway",
+  "contact": "sonaxaton, wannagotonorway",
+  "homepage": "https://mods.factorio.com/mod/sonaxaton-infinite-resources",
+  "description": "Makes all resources infinite.",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1",
+    "? sonaxaton-infinite-resources"
+  ]
+}

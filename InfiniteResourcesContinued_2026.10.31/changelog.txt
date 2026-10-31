@@ -1,0 +1,52 @@
+---------------------------------------------------------------------------------------------------
+Version: 2026.10.31
+Date: 2026-10-31
+  Changes:
+    - Updated to Factorio 2.1
+---------------------------------------------------------------------------------------------------
+Version: 0.4.9
+Date: 2024-10-22
+  Minor Changes:
+    - Updated to Factorio 2.0
+---------------------------------------------------------------------------------------------------
+Version: 0.4.8
+Date: 2021-03-14
+  Minor Changes:
+    - Use on_chunk_generated instead of on_chunk_charted for better performance
+---------------------------------------------------------------------------------------------------
+Version: 0.4.7
+Date: 2020-12-26
+  Minor Changes:
+    - Blacklisted Bitumen Seep from Pyanodons Petroleum Handling
+---------------------------------------------------------------------------------------------------
+Version: 0.4.6
+Date: 2020-11-29
+  Minor Changes:
+    - Updated to Factorio 1.1
+---------------------------------------------------------------------------------------------------
+Version: 0.4.5
+Date: 2020-10-06
+  Bugfixes:
+    - Made script that fixes resources when they're generated more reliable
+---------------------------------------------------------------------------------------------------
+Version: 0.4.4
+Date: 2020-08-14
+  Minor Changes:
+    - Factorio 1.0!
+---------------------------------------------------------------------------------------------------
+Version: 0.4.3
+Date: 2020-08-12
+  Minor Changes:
+    - Removed excessive logging
+---------------------------------------------------------------------------------------------------
+Version: 0.4.2
+Date: 2020-01-23
+  Changes:
+    - Updated to Factorio 0.18
+---------------------------------------------------------------------------------------------------
+Version: 0.4.0
+Date: 2019-11-11
+  Changes:
+    - Proper changelog
+  Bugfixes:
+    - Fixed resources generated before the mod was added not being made infinite
