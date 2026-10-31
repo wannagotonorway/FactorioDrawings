@@ -1,0 +1,15 @@
+{
+    "name": "LeylaaModContinued",
+    "version": "2026.10.31",
+    "title": "Leylaa's Mod Continued",
+    "author": "Leylaa, wannagotonorway",
+    "contact": "Leylaa, wannagotonorway",
+    "homepage": "https://mods.factorio.com/mod/Leylaa-Mod",
+    "description": "Logistic System and Kovarex Enrichment Process will only require red, green and blue science packs (This can be disabled in Mod Settings) \n\nSmall tree collisions and more light in the dark.",
+    "factorio_version": "2.1",
+    "dependencies": [
+        "base >= 2.1",
+        "? space-age >= 2.1",
+        "? Leylaa-Mod"
+    ]
+}

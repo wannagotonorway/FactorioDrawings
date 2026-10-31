@@ -1,0 +1,26 @@
+---------------------------------------------------------------------------------------------------
+Version: 2026.10.31
+Date: 2026-10-31
+  Changes:
+    - Updated to Factorio 2.1
+---------------------------------------------------------------------------------------------------
+Version: 0.0.5
+Date: 2026-02-26
+  Changes:
+    - Updated Dependencies
+  Bugfixes:
+    - Added checks for tech availability
+---------------------------------------------------------------------------------------------------
+Version: 0.0.4
+Date: 2025-01-14
+  Changes:
+    - Added conditions for Vanilla and SpaceAge
+    - Added science changes back in
+    - Added option to disable Sciences changes in Mod Settings.
+---------------------------------------------------------------------------------------------------
+Version: 0.0.3
+Date: 2024-12-05
+  Changes:
+    - Updated Load Conditions
+  Bugfixes:
+    - Version Update for SpaceAge
