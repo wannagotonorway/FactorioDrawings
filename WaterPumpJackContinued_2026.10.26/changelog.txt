@@ -1,0 +1,75 @@
+---------------------------------------------------------------------------------------------------
+Version: 2026.10.26
+Date: 2026-10-26
+  Info:
+    - Continued release for Factorio 2.1
+  Bugfixes:
+    - The water pumpjack can be hand-crafted again
+  Features:
+    - Module slots match the pumpjack. Speed, productivity and efficiency affect water output
+    - Base output is 10000 water per second
+
+---------------------------------------------------------------------------------------------------
+Version: 2.5.0
+Date: 2026-07-06
+  Changes:
+    - Compatibility with Factorio 2.1 was added (this was made possible by IhaQuer, thank you so much!)
+    - Breaking: due to prototype changes of the normal pumpjack, the position of the connector ports have been changed (please check your water connections)
+  Info:
+    - This is a compatibility release without support for horizontal/vertical flipping
+---------------------------------------------------------------------------------------------------
+Version: 2.4.2
+Date: 2025-02-02
+  Changes:
+    - The "Fulgoran enemies" workaround (from v2.4.1) is no longer necessary and was removed
+---------------------------------------------------------------------------------------------------
+Version: 2.4.1
+Date: 2024-12-05
+  Changes:
+    - The remnant graphics will now fallback to the base game default (so they are not blue anymore) when the "Fulgoran enemies" mod is used to prevent errors when starting the game (this is not a fix, this is a workaround)
+---------------------------------------------------------------------------------------------------
+Version: 2.4.0
+Date: 2024-11-07
+  Features:
+    - Spanish language support was added (by IvnSrv)
+---------------------------------------------------------------------------------------------------
+Version: 2.3.0
+Date: 2024-10-31
+  Features:
+    - The water pumpjack can now be placed below elevated rails
+    - The language support was improved by adding a translation for the mod name and description as well
+  Bugfixes:
+    - Chinese language support was fixed
+---------------------------------------------------------------------------------------------------
+Version: 2.2.0
+Date: 2024-10-28
+  Features:
+    - Russian language support was added (by dyxshooter)
+  Balancing:
+    - The water extraction speed was increased from 240 to 300 water per second
+    - The electricity requirement was increased from 90 kW to 300 kW
+    - The crafting requirements are now identical to the normal pumpjack
+---------------------------------------------------------------------------------------------------
+Version: 2.1.0
+Date: 2024-10-22
+  Features:
+    - Compatibility for Factorio Space Age was added
+    - Chinese language support was added (by SpringPizazz)
+  Balancing:
+    - [Space Age] Surface condition was added (now only usable on Nauvis and Gleba)
+  Bugfixes:
+    - The rocket capacity was fixed
+---------------------------------------------------------------------------------------------------
+Version: 2.0.0
+Date: 2024-10-21
+  Features:
+    - Compatibilty for Factorio 2.0 was added
+  Balancing:
+    - The water pumpjack now requires electricity (this was indented from the beginning, but the v1.1 mod API didn't support it)
+    - The stack size was increased from 10 to 20 (to increase consistency with the normal pumpjack)
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2024-02-25
+  Features:
+    - Initial release
+    - Supported languages: english, german

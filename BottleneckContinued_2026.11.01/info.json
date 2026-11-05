@@ -1,0 +1,14 @@
+{
+  "name": "BottleneckContinued",
+  "author": "Troels Bjerre Lund, Lucas Brandstaetter, Nexela, Michael Hanson, Rugal Bernstein, wannagotonorway",
+  "contact": "Troels Bjerre Lund, Lucas Brandstaetter, Nexela, Michael Hanson, Rugal Bernstein, wannagotonorway",
+  "version": "2026.11.01",
+  "factorio_version": "2.1",
+  "title": "Bottleneck Continued",
+  "homepage": "https://mods.factorio.com/mod/Bottleneck",
+  "description": "A tool for locating input starved machines.",
+  "dependencies": [
+    "base >= 2.1",
+    "? Bottleneck"
+  ]
+}

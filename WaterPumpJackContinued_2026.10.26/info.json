@@ -1,0 +1,15 @@
+{
+  "name": "WaterPumpJackContinued",
+  "version": "2026.10.26",
+  "title": "Water pumpjack Continued",
+  "author": "daahl, wannagotonorway",
+  "contact": "daahl, wannagotonorway",
+  "homepage": "https://mods.factorio.com/mod/water-pumpjack",
+  "description": "A water pumpjack to extract water anywhere from the ground at a low speed.",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1",
+    "? space-age >= 2.1",
+    "? water-pumpjack"
+  ]
+}

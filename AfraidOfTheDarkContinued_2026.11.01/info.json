@@ -1,0 +1,14 @@
+{
+	"name": "AfraidOfTheDarkContinued",
+	"version": "2026.11.01",
+	"title": "Afraid Of The Dark Continued",
+	"author": "BinbinHfr, wannagotonorway",
+	"contact": "BinbinHfr, wannagotonorway",
+	"homepage": "https://mods.factorio.com/mod/AfraidOfTheDark",
+	"description": "Night is too dark for you? Enforced flashlight and personal lights, powerful balloon lights or a pair of natural tinted night glasses could be the solution!",
+	"factorio_version": "2.1",
+	"dependencies": [
+		"base >= 2.1",
+		"? AfraidOfTheDark"
+	]
+}
