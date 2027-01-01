@@ -1,0 +1,1 @@
+D:/File/Projects/ServersCFG/AGENTS.md
